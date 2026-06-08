@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>mi primera declaracion</title>
+    <link rel="stylesheet" href="estilos.css">
+    <!-- Importar fuentes desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Great+Vibes&family=Dancing+Script:wght@400;500;600;700&family=Lobster&family=Satisfy&family=Tangerine&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+<div class="particles" id="particles"></div>
+<div class="hearts-container" id="heartsContainer"></div>
+
+<div class="main-layout">
+    <!-- Lado izquierdo/superior: corazón animado -->
+    <div class="heart-section">
+        <canvas id="heartCanvas" width="600" height="600"></canvas>
+        <div class="love-text text-top" id="topText">I LOVE YOU</div>
+        <div class="love-text text-bottom" id="bottomText">DANIELA</div>
+    </div>
+
+    <!-- Lado derecho/inferior: CARTA -->
+    <div class="carta-section">
+        <div class="carta-papel">
+            <div class="carta-header">
+                <span class="carta-fecha">✨ Con cariño, hoy y siempre ✨</span>
+                <span class="carta-corazoncito">❤️</span>
+            </div>
+            <div class="carta-contenido" id="cartaTextoDinamico">
+                <p id="textoEscrito"></p>
+            </div>
+            <div class="carta-firma">
+                — Con todo mi corazón 💌
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="music-control" id="musicToggle">🔇 MUSICA OFF</div>
+<div class="volume-slider">
+    <span>🔊</span>
+    <input type="range" id="volumeControl" min="0" max="100" value="50">
+</div>
+<div class="status-text" id="statusText">💿 Cargando...</div>
+
+<script src="script.js">
+    
+</script>
+</body>
+</html>
